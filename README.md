@@ -1,8 +1,8 @@
 # The Ninth Ferry — chart, sail and deliver across a drowned archipelago
 
-![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)
-![rank](https://make.fun/badge/best-open-world-game-20261224-0000/jehan771/ninth-ferry-openworld/rank.svg)
-![reward](https://make.fun/badge/best-open-world-game-20261224-0000/jehan771/ninth-ferry-openworld/reward.svg)
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/jehan771/ninth-ferry-openworld/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/jehan771/ninth-ferry-openworld/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
 An open-world 2D archipelago in one canvas. You are **Wren, courier of the Ninth
 Ferry** — the last boat still running between nine named islands in a drowned
